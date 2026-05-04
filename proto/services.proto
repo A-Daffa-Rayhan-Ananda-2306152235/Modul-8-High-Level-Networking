@@ -17,27 +17,27 @@ service ChatService {
     rpc Chat(stream ChatMessage) returns (stream ChatMessage);
 }
 
-messsage PaymentRequest {
+message PaymentRequest {
     string user_id = 1;
     double amount = 2;
 }
 
-messsage PaymentResponse {
+message PaymentResponse {
     bool success = 1;
 }
 
-messsage TransactionRequest {
+message TransactionRequest {
     string user_id = 1;
 }
 
-messsage TransactionResponse {
+message TransactionResponse {
     string transaction_id = 1;
     string status = 2;
     double amount = 3;
     string timestamp = 4;
 }
 
-messsage ChatMessage {
+message ChatMessage {
     string user_id = 1;
-    string messsage = 2;
+    string message = 2;
 }
